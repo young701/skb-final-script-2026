@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SKB 기말발표 최종 대본 · 38쪽 시선 일치 완결본</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f4f4f2;color:#222;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;line-height:1.85}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,0.96);backdrop-filter:blur(8px);border-bottom:1px solid #e2e0dc;padding:10px 20px}
+.topbar-inner{max-width:960px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mode-group,.timer-group{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.btn{border:1px solid #d6d3cd;background:#fff;color:#333;border-radius:6px;padding:6px 12px;font-size:13.5px;font-weight:600;cursor:pointer}
+.btn.active{background:#ea4c23;border-color:#ea4c23;color:#fff}
+.timer-readout{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px;padding:4px 10px;background:#f7f5f0;border-radius:6px;color:#222}
+.timer-target{font-size:12.5px;color:#666}
+main{max-width:960px;margin:auto;padding:34px 22px 96px}
+.intro{background:#fff;border:1px solid #dfddd8;border-radius:12px;padding:28px 32px;margin-bottom:22px}
+h1{font-size:27px;line-height:1.4;margin:0 0 12px;letter-spacing:-0.02em}
+.note{font-size:14.5px;color:#555;line-height:1.75}
+.stats-bar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.stat-chip{background:#faf8f5;border:1px solid #ebe6de;border-radius:8px;padding:8px 13px;font-size:13.5px;color:#333}
+.stat-chip b{color:#c83b16}
+.anchor-box{background:#fff8f5;border:1px solid #f5d2c8;border-radius:9px;padding:15px 18px;margin-top:16px;font-size:14.5px}
+.anchor-box div+div{margin-top:8px}
+a{color:#c83b16;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 26px}
+nav a{background:#fff;border:1px solid #dfddd8;color:#333;border-radius:6px;padding:4px 10px;font-size:13px;font-weight:600}
+nav a:hover{border-color:#ea4c23;color:#ea4c23;text-decoration:none}
+.part-banner{margin:34px 0 14px;padding:8px 14px;background:#262626;color:#fff;border-radius:7px;font-size:14px;font-weight:700;letter-spacing:-0.01em}
+.slide-card{background:#fff;border:1px solid #dedcd7;border-top:4px solid #ea4c23;border-radius:10px;padding:26px 32px;margin:18px 0;scroll-margin-top:72px}
+.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid #f0eeea}
+.head-left{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pdf-tag{background:#ea4c23;color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px}
+.chap-tag{background:#f3f1ed;color:#666;font-size:12px;font-weight:600;padding:2px 8px;border-radius:4px}
+h2{font-size:20px;line-height:1.4;margin:0;letter-spacing:-0.01em}
+.head-right{display:flex;align-items:center;gap:8px}
+.time-badge{font-size:12.5px;color:#666;background:#f8f7f4;padding:4px 9px;border-radius:5px;border:1px solid #ece9e2;font-variant-numeric:tabular-nums}
+.copy-btn{border:1px solid #dcd9d2;background:#fff;color:#444;font-size:12px;padding:4px 9px;border-radius:5px;cursor:pointer}
+.copy-btn:hover{border-color:#ea4c23;color:#ea4c23}
+.line-row{font-size:18px;margin:0 0 13px;color:#222}
+.core-row{background:#fffaf8;border-left:3px solid #ea4c23;padding:7px 12px;border-radius:0 6px 6px 0}
+.role-badge{display:inline-block;font-size:12px;font-weight:700;color:#786f63;background:#f3f0ea;border-radius:4px;padding:1px 8px;margin-right:8px;vertical-align:2px}
+.badge-core{background:#fde7e1;color:#b83211}
+strong{font-weight:700;color:#b83211}
+.stage{font-size:13.5px;padding:9px 13px;background:#f6f3ee;color:#665b4a;border-radius:6px;margin:10px 0 0}
+.kw-box{border-top:1px dashed #e6e3dc;margin-top:16px;padding-top:13px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.kw-label{font-size:12.5px;font-weight:700;color:#777}
+.kw-list{display:flex;gap:8px;flex-wrap:wrap}
+.kw-pill{background:#f6f5f2;border:1px solid #e5e2db;border-radius:6px;padding:4px 10px;font-size:14px;color:#333}
+.kw-pill b{color:#777;font-size:12px;margin-right:4px}
+.kw-core{background:#fff5f2;border-color:#f3c6b8}
+.kw-core b{color:#c83b16}
+body.mode-kw .script-body{display:none}
+body.mode-kw .kw-box{border-top:0;margin-top:0;padding-top:2px}
+body.mode-kw .kw-pill{font-size:16.5px;padding:7px 13px}
+body.mode-clean .role-badge,body.mode-clean .kw-box{display:none}
+@media(max-width:640px){
+  main{padding:20px 12px 80px}
+  .slide-card{padding:20px 18px}
+  .line-row{font-size:16.5px}
+  h1{font-size:23px}
+  h2{font-size:18px}
+}
+@media print{
+  body{background:#fff;line-height:1.6}
+  .topbar,nav,.copy-btn{display:none}
+  main{max-width:none;padding:0}
+  .intro{border:0;padding:0 0 12px;margin-bottom:12px;border-bottom:2px solid #222;border-radius:0}
+  .slide-card{break-inside:avoid;border:1px solid #ccc;border-top:2px solid #222;padding:12px 16px;margin:10px 0}
+  .line-row{font-size:11pt;margin:0 0 6px}
+  h2{font-size:13pt}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="mode-group">
+      <button type="button" class="btn active" onclick="setMode('full', this)">1회차 · 시선 일치 4줄 블록</button>
+      <button type="button" class="btn" onclick="setMode('clean', this)">순수 낭독문만</button>
+      <button type="button" class="btn" onclick="setMode('kw', this)">2회차 · 키워드 3개 암기</button>
+    </div>
+    <div class="timer-group">
+      <span class="timer-target">목표 18:29 (15~20분)</span>
+      <span id="timerDisplay" class="timer-readout">00:00</span>
+      <button type="button" class="btn" id="timerStartBtn" onclick="toggleTimer()">타이머 시작</button>
+      <button type="button" class="btn" onclick="resetTimer()">초기화</button>
+    </div>
+  </div>
+</div>
+<main>
+  <div class="intro">
+    <h1>SK브로드밴드 사업 전략 분석 및 미래 성장 전략<br><span style="font-size:19px;font-weight:600;color:#ea4c23">최종 38쪽 PPT 시선 동선 일치본 (상단 도입 → 중단 근거 → 하단 결론 → 넘김)</span></h1>
+    <div class="note">
+      PPT 화면의 실제 시각 흐름 그대로 <b>① 도입 [상단] → ② 근거 [중단 좌→우/위→아래] → ③ 핵심 [하단 결론 배너] → ④ 넘김 [다음 장]</b> 순서로 전면 재정렬했습니다.<br>
+      이제 PPT와 대본을 함께 볼 때 시선이 위아래로 꺾이지 않고 <b>위에서 맨 아래 주황 결론 박스까지 일직선</b>으로 내려갑니다.<br>
+      문서 바로가기: <a href="01_전체발표대본.md">01 전체 원고(.md)</a> · <a href="02_연습키워드.md">02 연습 키워드·체크리스트(.md)</a> · <a href="03_PPT발표자노트_복붙전용.txt">03 PPT 노트 복붙용(.txt)</a> · <a href="04_최종수정_검증메모.md">04 검증 리포트(.md)</a>
+    </div>
+    <div class="stats-bar">
+      <div class="stat-chip">총 발화 분량: <b>공백 제외 5,871자</b></div>
+      <div class="stat-chip">표준 소요 시간: <b>약 18분 29초</b></div>
+      <div class="stat-chip">오프닝+진단(01~17쪽): <b>약 08분 26초</b></div>
+      <div class="stat-chip">전략제안+실행(18~38쪽): <b>약 10분 03초 (핵심 집중)</b></div>
+    </div>
+    <div class="anchor-box">
+      <div><b>[통째 암기 1 · 오프닝 첫 문장 (01쪽 상단)]</b> 안녕하세요. SK브로드밴드 사업 전략과 미래 성장 전략을 발표할 2조 임동영입니다. 요즘 집에서 실시간 TV보다 OTT를 먼저 켜는 분들이 많으실 겁니다.</div>
+      <div><b>[통째 암기 2 · 클로징 핵심 문장 (34쪽 하단 결론)]</b> 요약하면 기존 유료방송은 알뜰하게 방어하고, 보유 자산으로 새로운 수익 축을 검증해 나가는 전략입니다.</div>
+    </div>
+  </div>
+  <nav><a href="#p01">01</a><a href="#p02">02</a><a href="#p03">03</a><a href="#p04">04</a><a href="#p05">05</a><a href="#p06">06</a><a href="#p07">07</a><a href="#p08">08</a><a href="#p09">09</a><a href="#p10">10</a><a href="#p11">11</a><a href="#p12">12</a><a href="#p13">13</a><a href="#p14">14</a><a href="#p15">15</a><a href="#p16">16</a><a href="#p17">17</a><a href="#p18">18</a><a href="#p19">19</a><a href="#p20">20</a><a href="#p21">21</a><a href="#p22">22</a><a href="#p23">23</a><a href="#p24">24</a><a href="#p25">25</a><a href="#p26">26</a><a href="#p27">27</a><a href="#p28">28</a><a href="#p29">29</a><a href="#p30">30</a><a href="#p31">31</a><a href="#p32">32</a><a href="#p33">33</a><a href="#p34">34</a><a href="#p38">38</a></nav>
+  <div class="part-banner">오프닝</div><section id="p01" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 01</span>
+      <span class="chap-tag">표지</span>
+      <h2>표지</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 32초 · 누적 00:32</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 안녕하세요. SK브로드밴드 사업 전략과 미래 성장 전략을 발표할 2조 임동영입니다. 요즘 집에서 실시간 TV보다 OTT를 먼저 켜는 분들이 많으실 겁니다.
+② 근거 [중단]: 이처럼 시청 환경이 바뀌면서 유료방송 시장 전체가 성장의 벽에 부딪혀 있습니다.
+③ 핵심 [하단 결론]: ★ 저희는 유료방송의 구조적 한계를 짚고, 데이터 기반 콘텐츠 IP 사업화를 미래 성장 전략으로 제안합니다.
+④ 넘김 [다음 장]: 발표가 어떤 순서로 이어지는지 목차부터 보겠습니다.
+[키워드] 1) TV에서 OTT로 → 2) ★ IP 사업화 성장 전략 → 3) 발표 순서" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>안녕하세요. SK브로드밴드 사업 전략과 미래 성장 전략을 발표할 2조 임동영입니다. 요즘 집에서 실시간 TV보다 OTT를 먼저 켜는 분들이 많으실 겁니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>이처럼 시청 환경이 바뀌면서 유료방송 시장 전체가 성장의 벽에 부딪혀 있습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>저희는 유료방송의 구조적 한계를 짚고, 데이터 기반 콘텐츠 IP 사업화를 미래 성장 전략으로 제안합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>발표가 어떤 순서로 이어지는지 목차부터 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> TV에서 OTT로</span><span class="kw-pill kw-core"><b>2 하단 결론</b> IP 사업화 성장 전략</span><span class="kw-pill"><b>3 넘김</b> 발표 순서</span></div>
+  </div>
+</section><section id="p02" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 02</span>
+      <span class="chap-tag">목차</span>
+      <h2>목차</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 30초 · 누적 01:02</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 발표는 화면의 왼쪽과 오른쪽, 두 흐름으로 구성했습니다.
+② 근거 [중단]: 왼쪽 1장부터 4장은 기업 개요와 수익구조, 현재 전략의 한계를 다룹니다. 오른쪽 5장부터 8장에서는 본업 방어와 콘텐츠 IP 사업화, 실행 로드맵을 제안합니다.
+③ 핵심 [하단 결론]: ★ 앞부분 진단은 핵심만 빠르게 짚고, 뒷부분 신규 전략과 실행 검증에 무게를 두겠습니다.
+④ 넘김 [다음 장]: 먼저 1장, SK브로드밴드가 어떤 사업을 하는지부터 보겠습니다.
+[키워드] 1) 좌우 1~8장 흐름 → 2) ★ 진단 압축·제안 집중 → 3) 기업 개요" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>발표는 화면의 왼쪽과 오른쪽, 두 흐름으로 구성했습니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 1장부터 4장은 기업 개요와 수익구조, 현재 전략의 한계를 다룹니다. 오른쪽 5장부터 8장에서는 본업 방어와 콘텐츠 IP 사업화, 실행 로드맵을 제안합니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>앞부분 진단은 핵심만 빠르게 짚고, 뒷부분 신규 전략과 실행 검증에 무게를 두겠습니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>먼저 1장, SK브로드밴드가 어떤 사업을 하는지부터 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 좌우 1~8장 흐름</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 진단 압축·제안 집중</span><span class="kw-pill"><b>3 넘김</b> 기업 개요</span></div>
+  </div>
+</section><div class="part-banner">Part 1 · 현황과 한계 진단</div><section id="p03" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 03</span>
+      <span class="chap-tag">01 기업·산업 개요</span>
+      <h2>SK브로드밴드 기업 및 사업 개요</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 25초 · 누적 01:27</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: SK브로드밴드는 통신과 미디어를 함께 운영하는 기업입니다.
+② 근거 [중단]: 왼쪽이 B tv와 케이블TV 부문이고, 오른쪽이 초고속인터넷과 데이터센터 같은 유선통신 부문입니다.
+③ 핵심 [하단 결론]: ★ 이번 발표는 큰 변화를 겪고 있는 왼쪽 미디어 사업, 특히 유료방송에 집중합니다.
+④ 넘김 [다음 장]: 두 부문의 실제 매출 흐름이 어떻게 다른지 바로 비교해 보겠습니다.
+[키워드] 1) 왼쪽 미디어·오른쪽 통신 → 2) ★ 유료방송 집중 → 3) 매출 추이 비교" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>SK브로드밴드는 통신과 미디어를 함께 운영하는 기업입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽이 B tv와 케이블TV 부문이고, 오른쪽이 초고속인터넷과 데이터센터 같은 유선통신 부문입니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>이번 발표는 큰 변화를 겪고 있는 왼쪽 미디어 사업, 특히 유료방송에 집중합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>두 부문의 실제 매출 흐름이 어떻게 다른지 바로 비교해 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 왼쪽 미디어·오른쪽 통신</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 유료방송 집중</span><span class="kw-pill"><b>3 넘김</b> 매출 추이 비교</span></div>
+  </div>
+</section><section id="p04" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 04</span>
+      <span class="chap-tag">01 기업·산업 개요</span>
+      <h2>사업 구조 및 매출 현황</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 30초 · 누적 01:57</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 두 사업 부문의 매출 비중과 최근 3년 추이입니다.
+② 근거 [중단]: 왼쪽 원처럼 작년 매출 4조 5,300억 원 중 미디어는 42%입니다. 그런데 오른쪽 주황 막대는 3년째 1조 9천억 원대에 머물렀고, 성장은 회색 유선통신에서만 나왔습니다.
+③ 핵심 [하단 결론]: ★ 회사 전체가 멈춘 건 아니지만, 매출의 42%를 맡는 미디어 성장이 정체돼 있습니다.
+④ 넘김 [다음 장]: 왜 미디어가 멈췄는지 유료방송 시장 상황부터 보겠습니다.
+[키워드] 1) 왼쪽 4.53조·오른쪽 추이 → 2) ★ 미디어 42% 성장 정체 → 3) 시장 전체 변화" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>두 사업 부문의 매출 비중과 최근 3년 추이입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 원처럼 작년 매출 4조 5,300억 원 중 미디어는 42%입니다. 그런데 오른쪽 주황 막대는 3년째 1조 9천억 원대에 머물렀고, 성장은 회색 유선통신에서만 나왔습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>회사 전체가 멈춘 건 아니지만, 매출의 42%를 맡는 미디어 성장이 정체돼 있습니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>왜 미디어가 멈췄는지 유료방송 시장 상황부터 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 왼쪽 4.53조·오른쪽 추이</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 미디어 42% 성장 정체</span><span class="kw-pill"><b>3 넘김</b> 시장 전체 변화</span></div>
+  </div>
+</section><section id="p05" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 05</span>
+      <span class="chap-tag">01 기업·산업 개요</span>
+      <h2>OTT 확산과 유료방송의 변화</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 35초 · 누적 02:32</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 올해 상반기 매체별 가입자 증감률입니다.
+② 근거 [중단]: 위쪽 카드를 보면 전체 시장은 0.29%, 케이블TV는 1.59% 줄었지만 두 번째 칸 IPTV는 0.47% 늘었습니다. 아래 흐름처럼 유료방송을 끊고 OTT로 옮기는 코드커팅 속에서도 IPTV가 버텨 준 결과입니다.
+③ 핵심 [하단 결론]: ★ 전체 유료방송 시장은 축소되고 있지만, IPTV는 상대적으로 가입 기반을 유지하고 있습니다.
+④ 넘김 [다음 장]: 그럼 가입 기반만 지키면 매출도 늘어날까요? 돈 버는 구조부터 보겠습니다.
+[키워드] 1) 상반기 증감·코드커팅 → 2) ★ IPTV 기반 상대적 유지 → 3) 유료방송 사업모델" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>올해 상반기 매체별 가입자 증감률입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>위쪽 카드를 보면 전체 시장은 0.29%, 케이블TV는 1.59% 줄었지만 두 번째 칸 IPTV는 0.47% 늘었습니다. 아래 흐름처럼 유료방송을 끊고 OTT로 옮기는 코드커팅 속에서도 IPTV가 버텨 준 결과입니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>전체 유료방송 시장은 축소되고 있지만, IPTV는 상대적으로 가입 기반을 유지하고 있습니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>그럼 가입 기반만 지키면 매출도 늘어날까요? 돈 버는 구조부터 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 상반기 증감·코드커팅</span><span class="kw-pill kw-core"><b>2 하단 결론</b> IPTV 기반 상대적 유지</span><span class="kw-pill"><b>3 넘김</b> 유료방송 사업모델</span></div>
+  </div>
+</section><section id="p06" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 06</span>
+      <span class="chap-tag">02 사업모델</span>
+      <h2>유료방송 사업모델</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 30초 · 누적 03:02</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 유료방송은 시청자와 기업 고객을 잇는 양면시장 구조입니다.
+② 근거 [중단]: 왼쪽 시청자에게 수신료와 VOD·단말 요금을 받고, 오른쪽 기업에는 홈쇼핑 수수료와 광고비를 받습니다. 그리고 아래쪽 콘텐츠 공급자에게 프로그램 이용 대가를 냅니다.
+③ 핵심 [하단 결론]: ★ 결국 가입 기반이 수신료와 기업 대상 플랫폼 수익의 기반으로 함께 작동합니다.
+④ 넘김 [다음 장]: 실제로 어느 항목에서 매출이 가장 많이 나오는지 보겠습니다.
+[키워드] 1) 양면시장 좌우·하단 대가 → 2) ★ 가입 기반이 양쪽 뿌리 → 3) 항목별 매출 비중" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>유료방송은 시청자와 기업 고객을 잇는 양면시장 구조입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 시청자에게 수신료와 VOD·단말 요금을 받고, 오른쪽 기업에는 홈쇼핑 수수료와 광고비를 받습니다. 그리고 아래쪽 콘텐츠 공급자에게 프로그램 이용 대가를 냅니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>결국 가입 기반이 수신료와 기업 대상 플랫폼 수익의 기반으로 함께 작동합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>실제로 어느 항목에서 매출이 가장 많이 나오는지 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 양면시장 좌우·하단 대가</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 가입 기반이 양쪽 뿌리</span><span class="kw-pill"><b>3 넘김</b> 항목별 매출 비중</span></div>
+  </div>
+</section><section id="p07" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 07</span>
+      <span class="chap-tag">02 사업모델</span>
+      <h2>주요 수익원별 매출 구성</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 30초 · 누적 03:32</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 작년 IPTV 방송사업매출 1조 6,263억 원의 구성입니다.
+② 근거 [중단]: 오른쪽 위 기본채널 수신료가 45.1%, 홈쇼핑 수수료가 32.6%입니다. 반면 시청자가 추가 결제하는 유료 VOD와 유료채널은 합쳐도 10.4%에 그칩니다.
+③ 핵심 [하단 결론]: ★ 기본채널 수신료와 홈쇼핑 송출수수료, 두 항목이 전체의 약 77.7%를 차지합니다.
+④ 넘김 [다음 장]: 이 수익원들은 매출이 늘어나는 조건도 서로 다릅니다.
+[키워드] 1) 1조 6,263억 항목 비중 → 2) ★ 기본·홈쇼핑 77.7% 편중 → 3) 수익원별 조건" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>작년 IPTV 방송사업매출 1조 6,263억 원의 구성입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>오른쪽 위 기본채널 수신료가 45.1%, 홈쇼핑 수수료가 32.6%입니다. 반면 시청자가 추가 결제하는 유료 VOD와 유료채널은 합쳐도 10.4%에 그칩니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>기본채널 수신료와 홈쇼핑 송출수수료, 두 항목이 전체의 약 77.7%를 차지합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 수익원들은 매출이 늘어나는 조건도 서로 다릅니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 1조 6,263억 항목 비중</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 기본·홈쇼핑 77.7% 편중</span><span class="kw-pill"><b>3 넘김</b> 수익원별 조건</span></div>
+  </div>
+</section><section id="p08" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 08</span>
+      <span class="chap-tag">02 사업모델</span>
+      <h2>수익구조의 특성</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 30초 · 누적 04:02</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 주요 수익원들을 결정 요인별로 묶은 표입니다.
+② 근거 [중단]: 맨 위 기본 수신료는 가입자 수에 연동되지만, 둘째 줄 VOD는 추가 소비가 필요합니다. 셋째 줄 홈쇼핑·광고는 계약 조건에 좌우되고, 넷째 줄 셋톱박스는 교체 수요를 따릅니다.
+③ 핵심 [하단 결론]: ★ 즉 가입자 규모뿐 아니라 추가 소비와 계약 조건, 관련 비용이 수익성에 영향을 줍니다.
+④ 넘김 [다음 장]: 실제 시장에서 이 수익원들이 어떻게 움직였는지 보겠습니다.
+[키워드] 1) 네 줄 매출 결정 요인 → 2) ★ 추가 소비·계약·비용 영향 → 3) 시장 실제 변화" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>주요 수익원들을 결정 요인별로 묶은 표입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>맨 위 기본 수신료는 가입자 수에 연동되지만, 둘째 줄 VOD는 추가 소비가 필요합니다. 셋째 줄 홈쇼핑·광고는 계약 조건에 좌우되고, 넷째 줄 셋톱박스는 교체 수요를 따릅니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>즉 가입자 규모뿐 아니라 추가 소비와 계약 조건, 관련 비용이 수익성에 영향을 줍니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>실제 시장에서 이 수익원들이 어떻게 움직였는지 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 네 줄 매출 결정 요인</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 추가 소비·계약·비용 영향</span><span class="kw-pill"><b>3 넘김</b> 시장 실제 변화</span></div>
+  </div>
+</section><section id="p09" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 09</span>
+      <span class="chap-tag">03 경쟁환경</span>
+      <h2>유료방송 시장의 성장 정체</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 27초 · 누적 04:29</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 작년 국내 IPTV 시장 전체의 매출 증감률입니다.
+② 근거 [중단]: 왼쪽 전체 매출은 0.1% 성장에 그쳤습니다. 반면 가운데 광고 매출은 16.8%, 오른쪽 유료 VOD 수신료는 14.1%나 급감했습니다.
+③ 핵심 [하단 결론]: ★ 가입 기반이 유지돼도 기존 광고와 유료 콘텐츠 수익은 빠르게 약해지고 있습니다.
+④ 넘김 [다음 장]: 이 현상이 통신 3사에서도 똑같이 나타나는지 비교해 보겠습니다.
+[키워드] 1) 전체 +0.1%·광고·VOD 급감 → 2) ★ 기존 광고·유료 수익 약화 → 3) 3사 경쟁 비교" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>작년 국내 IPTV 시장 전체의 매출 증감률입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 전체 매출은 0.1% 성장에 그쳤습니다. 반면 가운데 광고 매출은 16.8%, 오른쪽 유료 VOD 수신료는 14.1%나 급감했습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>가입 기반이 유지돼도 기존 광고와 유료 콘텐츠 수익은 빠르게 약해지고 있습니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 현상이 통신 3사에서도 똑같이 나타나는지 비교해 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 전체 +0.1%·광고·VOD 급감</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 기존 광고·유료 수익 약화</span><span class="kw-pill"><b>3 넘김</b> 3사 경쟁 비교</span></div>
+  </div>
+</section><section id="p10" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 10</span>
+      <span class="chap-tag">03 경쟁환경</span>
+      <h2>IPTV 3사 경쟁 현황</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 32초 · 누적 05:01</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 올해 3분기 IPTV 3사 실적을 비교한 표입니다.
+② 근거 [중단]: 1위 KT와 SK브로드밴드 모두 가입자는 늘었지만 방송 매출은 줄었습니다. 맨 아랫줄처럼 3사 모두 AI 전환인 AX나 인터넷·기업인프라에서 성장을 찾고 있습니다.
+③ 핵심 [하단 결론]: ★ 집계 범위 차이를 감안해도, 가입자 증가가 매출 성장으로 이어지지 않는 건 SK브로드밴드만의 문제가 아닙니다.
+④ 넘김 [다음 장]: 그렇다면 SK브로드밴드는 지금 어떤 전략으로 대응하고 있을까요?
+[키워드] 1) 3사 가입자·비방송 성장 → 2) ★ SKB만의 문제가 아님 → 3) SKB 현재 전략" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>올해 3분기 IPTV 3사 실적을 비교한 표입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>1위 KT와 SK브로드밴드 모두 가입자는 늘었지만 방송 매출은 줄었습니다. 맨 아랫줄처럼 3사 모두 AI 전환인 AX나 인터넷·기업인프라에서 성장을 찾고 있습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>집계 범위 차이를 감안해도, 가입자 증가가 매출 성장으로 이어지지 않는 건 SK브로드밴드만의 문제가 아닙니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>그렇다면 SK브로드밴드는 지금 어떤 전략으로 대응하고 있을까요?</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 3사 가입자·비방송 성장</span><span class="kw-pill kw-core"><b>2 하단 결론</b> SKB만의 문제가 아님</span><span class="kw-pill"><b>3 넘김</b> SKB 현재 전략</span></div>
+  </div>
+</section><section id="p11" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 11</span>
+      <span class="chap-tag">04 현재 전략</span>
+      <h2>SK브로드밴드의 현재 전략</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 31초 · 누적 05:32</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 현재 SK브로드밴드가 추진하는 네 가지 전략입니다.
+② 근거 [중단]: 위쪽 결합·구독상품과 에이닷 AI 탐색으로 편의를 높입니다. 아래쪽에서는 장애를 미리 잡는 품질관리 시스템 AQUA와, TV에서 본 상품을 모바일로 사는 B tv 핫딜로 경험을 넓히고 있습니다.
+③ 핵심 [하단 결론]: ★ 네 전략 모두 기존 B tv 고객 유지와 내부 콘텐츠 이용 활성화에 맞춰져 있습니다.
+④ 넘김 [다음 장]: 이 전략들의 실제 성과와 한계를 표로 짚어 보겠습니다.
+[키워드] 1) 결합·에이닷·AQUA·핫딜 → 2) ★ 기존 고객 유지·이용 활성화 → 3) 성과와 한계" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>현재 SK브로드밴드가 추진하는 네 가지 전략입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>위쪽 결합·구독상품과 에이닷 AI 탐색으로 편의를 높입니다. 아래쪽에서는 장애를 미리 잡는 품질관리 시스템 AQUA와, TV에서 본 상품을 모바일로 사는 B tv 핫딜로 경험을 넓히고 있습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>네 전략 모두 기존 B tv 고객 유지와 내부 콘텐츠 이용 활성화에 맞춰져 있습니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 전략들의 실제 성과와 한계를 표로 짚어 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 결합·에이닷·AQUA·핫딜</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 기존 고객 유지·이용 활성화</span><span class="kw-pill"><b>3 넘김</b> 성과와 한계</span></div>
+  </div>
+</section><section id="p12" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 12</span>
+      <span class="chap-tag">04 현재 전략</span>
+      <h2>현재 전략의 성과와 한계</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 29초 · 누적 06:01</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 네 전략의 주요 지표와 한계를 정리한 표입니다.
+② 근거 [중단]: 둘째 줄 에이닷은 구매율이 높지만 전체 매출 개선은 미확인 상태입니다. 맨 아래 핫딜도 10개월 누적 판매액 100억 원을 넘겼지만 무수수료 구조라 직접 매출은 아닙니다.
+③ 핵심 [하단 결론]: ★ 따라서 기존 사업 방어에는 효과가 기대되지만, 독립적인 신규 수익원으로는 한계가 있습니다.
+④ 넘김 [다음 장]: 여기서 실적을 관통하는 핵심 질문 하나가 남습니다.
+[키워드] 1) 에이닷·핫딜 100억 지표 → 2) ★ 방어엔 유효·신규 수익원 한계 → 3) 핵심 질문 전환" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>네 전략의 주요 지표와 한계를 정리한 표입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>둘째 줄 에이닷은 구매율이 높지만 전체 매출 개선은 미확인 상태입니다. 맨 아래 핫딜도 10개월 누적 판매액 100억 원을 넘겼지만 무수수료 구조라 직접 매출은 아닙니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>따라서 기존 사업 방어에는 효과가 기대되지만, 독립적인 신규 수익원으로는 한계가 있습니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>여기서 실적을 관통하는 핵심 질문 하나가 남습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 에이닷·핫딜 100억 지표</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 방어엔 유효·신규 수익원 한계</span><span class="kw-pill"><b>3 넘김</b> 핵심 질문 전환</span></div>
+  </div>
+</section><section id="p13" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 13</span>
+      <span class="chap-tag">05 전략적 과제</span>
+      <h2>IPTV 가입자는 늘었는데, 왜 유료방송 매출은 줄었을까?</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 29초 · 누적 06:30</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 바로 화면의 질문입니다. IPTV 가입자는 늘었는데 왜 유료방송 매출은 줄었을까요?
+② 근거 [중단]: 아래 숫자를 보면 올해 3분기 IPTV 가입자는 0.8% 늘었지만, 케이블을 포함한 유료방송 매출은 0.3% 줄었습니다.
+③ 핵심 [하단 결론]: ★ 가입자 유치에만 기대서는 더 이상 매출을 키우기 어렵다는 분명한 신호입니다.
+④ 넘김 [다음 장]: 그 원인을 가입 구성과 내부 수익, 비용의 세 단계로 짚어 보겠습니다.
+[키워드] 1) 핵심 질문·+0.8% 대 -0.3% → 2) ★ 가입자 확보만으론 한계 → 3) 세 가지 원인 분해" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>바로 화면의 질문입니다. IPTV 가입자는 늘었는데 왜 유료방송 매출은 줄었을까요?</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>아래 숫자를 보면 올해 3분기 IPTV 가입자는 0.8% 늘었지만, 케이블을 포함한 유료방송 매출은 0.3% 줄었습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>가입자 유치에만 기대서는 더 이상 매출을 키우기 어렵다는 분명한 신호입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>그 원인을 가입 구성과 내부 수익, 비용의 세 단계로 짚어 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 핵심 질문·+0.8% 대 -0.3%</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 가입자 확보만으론 한계</span><span class="kw-pill"><b>3 넘김</b> 세 가지 원인 분해</span></div>
+  </div>
+</section><section id="p14" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 14</span>
+      <span class="chap-tag">05 전략적 과제</span>
+      <h2>IPTV 순증에도 전체 가입 기반은 축소</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 29초 · 누적 06:59</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 첫째 원인은 전체 가입 기반의 변화입니다.
+② 근거 [중단]: 왼쪽 IPTV는 676.2만 단자로 늘었지만, 가운데 케이블TV에서 10.3만 단자가 빠졌습니다. 결국 오른쪽 전체 기반은 약 5만 단자 줄어든 940.9만 단자가 됐습니다.
+③ 핵심 [하단 결론]: ★ IPTV 신규 가입 증가만으로는 케이블TV 이탈을 메우기 어려웠던 겁니다.
+④ 넘김 [다음 장]: 둘째로 IPTV 내부 매출은 어떻게 변했는지 보겠습니다.
+[키워드] 1) IPTV 증가·케이블 10.3만 이탈 → 2) ★ 케이블 이탈 메우기 어려움 → 3) IPTV 내부 매출" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>첫째 원인은 전체 가입 기반의 변화입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 IPTV는 676.2만 단자로 늘었지만, 가운데 케이블TV에서 10.3만 단자가 빠졌습니다. 결국 오른쪽 전체 기반은 약 5만 단자 줄어든 940.9만 단자가 됐습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>IPTV 신규 가입 증가만으로는 케이블TV 이탈을 메우기 어려웠던 겁니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>둘째로 IPTV 내부 매출은 어떻게 변했는지 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> IPTV 증가·케이블 10.3만 이탈</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 케이블 이탈 메우기 어려움</span><span class="kw-pill"><b>3 넘김</b> IPTV 내부 매출</span></div>
+  </div>
+</section><section id="p15" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 15</span>
+      <span class="chap-tag">05 전략적 과제</span>
+      <h2>기본 수신료 증가에도 추가 콘텐츠 수익 감소</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 31초 · 누적 07:30</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 작년 IPTV 방송매출의 항목별 증감액입니다.
+② 근거 [중단]: 왼쪽 기본채널 수신료가 117억 원 늘었지만 기본 프로그램 사용료도 똑같이 117억 원 늘었습니다. 반면 VOD와 유료채널은 오른쪽처럼 합쳐 247억 원이 빠지며 전체 매출도 77억 원 줄었습니다.
+③ 핵심 [하단 결론]: ★ 결국 기본 가입 수익 확대만으로는 추가 콘텐츠 수익 감소를 메우기 어렵습니다.
+④ 넘김 [다음 장]: 셋째로 비용 부담과 주력 수익원의 안정성도 봐야 합니다.
+[키워드] 1) +117억 대 -247억·전체 -77억 → 2) ★ 기본 수익만으로 감소분 못 메움 → 3) 비용·홈쇼핑 부담" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>작년 IPTV 방송매출의 항목별 증감액입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 기본채널 수신료가 117억 원 늘었지만 기본 프로그램 사용료도 똑같이 117억 원 늘었습니다. 반면 VOD와 유료채널은 오른쪽처럼 합쳐 247억 원이 빠지며 전체 매출도 77억 원 줄었습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>결국 기본 가입 수익 확대만으로는 추가 콘텐츠 수익 감소를 메우기 어렵습니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>셋째로 비용 부담과 주력 수익원의 안정성도 봐야 합니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> +117억 대 -247억·전체 -77억</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 기본 수익만으로 감소분 못 메움</span><span class="kw-pill"><b>3 넘김</b> 비용·홈쇼핑 부담</span></div>
+  </div>
+</section><section id="p16" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 16</span>
+      <span class="chap-tag">05 전략적 과제</span>
+      <h2>비용 부담과 기존 수익원의 안정성</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 28초 · 누적 07:58</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 외형 성장이 멈춘 사이 비용과 협상 변수도 커졌습니다.
+② 근거 [중단]: 왼쪽처럼 통신을 포함한 전사 마케팅비는 8.9% 늘었습니다. 오른쪽 홈쇼핑 수수료는 매출의 32.6%에 달하지만 매년 송출 대가 협상에 영향을 받습니다.
+③ 핵심 [하단 결론]: ★ 따라서 수익 규모뿐 아니라 고객 유지 비용과 주요 수익원의 안정성 관리가 필요합니다.
+④ 넘김 [다음 장]: 이 진단을 종합하면 핵심 과제는 두 가지로 압축됩니다.
+[키워드] 1) 마케팅비 +8.9%·홈쇼핑 32.6% → 2) ★ 유지 비용·수익원 안정성 관리 → 3) 두 가지 전략 과제" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>외형 성장이 멈춘 사이 비용과 협상 변수도 커졌습니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽처럼 통신을 포함한 전사 마케팅비는 8.9% 늘었습니다. 오른쪽 홈쇼핑 수수료는 매출의 32.6%에 달하지만 매년 송출 대가 협상에 영향을 받습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>따라서 수익 규모뿐 아니라 고객 유지 비용과 주요 수익원의 안정성 관리가 필요합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 진단을 종합하면 핵심 과제는 두 가지로 압축됩니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 마케팅비 +8.9%·홈쇼핑 32.6%</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 유지 비용·수익원 안정성 관리</span><span class="kw-pill"><b>3 넘김</b> 두 가지 전략 과제</span></div>
+  </div>
+</section><section id="p17" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 17</span>
+      <span class="chap-tag">05 전략적 과제</span>
+      <h2>핵심 전략적 과제</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 28초 · 누적 08:26</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 앞선 분석에서 이어지는 두 가지 전략적 과제입니다.
+② 근거 [중단]: 왼쪽 첫째는 유지 비용과 수익성을 관리해 본업을 안정화하는 것입니다. 오른쪽 둘째는 보유 데이터와 미디어 자산으로 외부 기업 대상 B2B 수요를 발굴하는 것입니다.
+③ 핵심 [하단 결론]: ★ 즉 기존 고객 기반을 보전해 신규 성장의 원천으로 활용해야 합니다.
+④ 넘김 [다음 장]: 두 과제를 어떻게 병행할지 향후 전략의 전체 방향을 보겠습니다.
+[키워드] 1) 수익 기반 안정화·외부 수익화 → 2) ★ 기반 보전해 신규 성장 원천으로 → 3) 양손잡이 전략 방향" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>앞선 분석에서 이어지는 두 가지 전략적 과제입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 첫째는 유지 비용과 수익성을 관리해 본업을 안정화하는 것입니다. 오른쪽 둘째는 보유 데이터와 미디어 자산으로 외부 기업 대상 B2B 수요를 발굴하는 것입니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>즉 기존 고객 기반을 보전해 신규 성장의 원천으로 활용해야 합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>두 과제를 어떻게 병행할지 향후 전략의 전체 방향을 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 수익 기반 안정화·외부 수익화</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 기반 보전해 신규 성장 원천으로</span><span class="kw-pill"><b>3 넘김</b> 양손잡이 전략 방향</span></div>
+  </div>
+</section><div class="part-banner">Part 2 · 방어와 신규 IP 사업화 제안</div><section id="p18" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 18</span>
+      <span class="chap-tag">06 제안 1) 기존 사업 방어</span>
+      <h2>향후 전략의 전체 방향</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 31초 · 누적 08:57</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 두 과제를 수업에서 배운 양손잡이 경영으로 설계했습니다.
+② 근거 [중단]: 왼쪽에서는 이탈 위험 고객만 골라 붙잡는 선별 리텐션과 수익성 중심 운영으로 기존 사업을 방어합니다. 동시에 오른쪽에서는 데이터 기반 콘텐츠 IP 사업화로 신규 시장을 개척합니다.
+③ 핵심 [하단 결론]: ★ 기존 사업을 방어해 시청 데이터와 B tv 화면을 지키는 것이 곧 신규 시장 개척의 전제입니다.
+④ 넘김 [다음 장]: 먼저 전제가 되는 기존 사업 방어 전략부터 짧게 짚겠습니다.
+[키워드] 1) 양손잡이 경영·방어와 개척 → 2) ★ 기존 방어가 신규 개척의 전제 → 3) 방어 세부 전략" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>두 과제를 수업에서 배운 양손잡이 경영으로 설계했습니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽에서는 이탈 위험 고객만 골라 붙잡는 선별 리텐션과 수익성 중심 운영으로 기존 사업을 방어합니다. 동시에 오른쪽에서는 데이터 기반 콘텐츠 IP 사업화로 신규 시장을 개척합니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>기존 사업을 방어해 시청 데이터와 B tv 화면을 지키는 것이 곧 신규 시장 개척의 전제입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>먼저 전제가 되는 기존 사업 방어 전략부터 짧게 짚겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 양손잡이 경영·방어와 개척</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 기존 방어가 신규 개척의 전제</span><span class="kw-pill"><b>3 넘김</b> 방어 세부 전략</span></div>
+  </div>
+</section><section id="p19" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 19</span>
+      <span class="chap-tag">06 제안 1) 기존 사업 방어</span>
+      <h2>기존 사업 방어 전략</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 37초 · 누적 09:34</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 방어 전략은 기존 서비스를 선별 적용하고 지표를 수익성 중심으로 바꾸는 것입니다.
+② 근거 [중단]: 첫 줄 고위험군에 구독 체험을 권하고, 둘째 줄 해지 방지 전담 창구인 Save-desk로 케이블 고객의 B tv 전환을 유도합니다. 셋째 줄 AQUA 선제 점검과 최신 셋톱박스 AI 5 교체도 혜택 차감 후 수익 기준으로 관리합니다.
+③ 핵심 [하단 결론]: ★ 일괄적인 신규 유치보다 비용 효율적인 고객 유지에 집중하자는 제안입니다.
+④ 넘김 [다음 장]: 이제 이렇게 지켜낸 자산으로 열 신규 시장을 본격적으로 제안드리겠습니다.
+[키워드] 1) 고위험군·Save-desk·AI 5 → 2) ★ 비용 효율적 고객 유지 집중 → 3) 신규 시장 본론" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>방어 전략은 기존 서비스를 선별 적용하고 지표를 수익성 중심으로 바꾸는 것입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>첫 줄 고위험군에 구독 체험을 권하고, 둘째 줄 해지 방지 전담 창구인 Save-desk로 케이블 고객의 B tv 전환을 유도합니다. 셋째 줄 AQUA 선제 점검과 최신 셋톱박스 AI 5 교체도 혜택 차감 후 수익 기준으로 관리합니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>일괄적인 신규 유치보다 비용 효율적인 고객 유지에 집중하자는 제안입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이제 이렇게 지켜낸 자산으로 열 신규 시장을 본격적으로 제안드리겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 고위험군·Save-desk·AI 5</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 비용 효율적 고객 유지 집중</span><span class="kw-pill"><b>3 넘김</b> 신규 시장 본론</span></div>
+  </div>
+</section><section id="p20" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 20</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>기존 미디어 자산으로 새로운 시장을 개척하다</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 25초 · 누적 09:59</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 이제부터가 저희 2조가 제안하는 미래 성장 전략의 본론입니다.
+② 근거 [중단]: 수백만 가구에서 쌓인 시청·결제 데이터와 B tv 화면을 결합해 외부 기업 고객을 찾습니다.
+③ 핵심 [하단 결론]: ★ 기존 미디어 자산으로 여는 신규 B2B 사업, 바로 데이터 기반 콘텐츠 IP 사업화입니다.
+④ 넘김 [다음 장]: 누구와 누구를 연결하는 사업인지 구조도부터 보겠습니다.
+[키워드] 1) 시청 데이터 × B tv 화면 → 2) ★ 데이터 기반 콘텐츠 IP 사업화 → 3) 사업 연결 구조" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>이제부터가 저희 2조가 제안하는 미래 성장 전략의 본론입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>수백만 가구에서 쌓인 시청·결제 데이터와 B tv 화면을 결합해 외부 기업 고객을 찾습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>기존 미디어 자산으로 여는 신규 B2B 사업, 바로 데이터 기반 콘텐츠 IP 사업화입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>누구와 누구를 연결하는 사업인지 구조도부터 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 시청 데이터 × B tv 화면</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 데이터 기반 콘텐츠 IP 사업화</span><span class="kw-pill"><b>3 넘김</b> 사업 연결 구조</span></div>
+  </div>
+</section><section id="p21" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 21</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>신규 시장 : 콘텐츠 IP 사업화</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 34초 · 누적 10:33</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 콘텐츠 IP를 굿즈·식품·패션·전시 등으로 확장하려는 시장을 잇는 구조입니다.
+② 근거 [중단]: 왼쪽 제작사 같은 IP 권리자와 오른쪽 브랜드·유통사 사이에 SK브로드밴드가 섭니다. 가운데 상자처럼 후보 분석과 수요 검증, 협업 연결, B tv 홍보를 맡습니다.
+③ 핵심 [하단 결론]: ★ 직접 제작하거나 판권을 매입하지 않고, 외부 기업의 사업화 의사결정을 지원하는 모델입니다.
+④ 넘김 [다음 장]: 왜 지금 양측 기업들이 이런 지원을 필요로 하는지 현장의 문제를 보겠습니다.
+[키워드] 1) 권리자·SKB·활용 기업 → 2) ★ 외부 기업의 의사결정 지원 → 3) 양측 현장 문제" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>콘텐츠 IP를 굿즈·식품·패션·전시 등으로 확장하려는 시장을 잇는 구조입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 제작사 같은 IP 권리자와 오른쪽 브랜드·유통사 사이에 SK브로드밴드가 섭니다. 가운데 상자처럼 후보 분석과 수요 검증, 협업 연결, B tv 홍보를 맡습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>직접 제작하거나 판권을 매입하지 않고, 외부 기업의 사업화 의사결정을 지원하는 모델입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>왜 지금 양측 기업들이 이런 지원을 필요로 하는지 현장의 문제를 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 권리자·SKB·활용 기업</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 외부 기업의 의사결정 지원</span><span class="kw-pill"><b>3 넘김</b> 양측 현장 문제</span></div>
+  </div>
+</section><section id="p22" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 22</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>IP 협업 시장의 양측 문제</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 37초 · 누적 11:10</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 현재 IP 협업 시장에서는 활용 기업과 권리자 양쪽 모두 실패 위험을 안고 있습니다.
+② 근거 [중단]: 왼쪽 기업은 덜 팔려도 먼저 지급을 보장하는 최소 계약금, 즉 MG 부담이 큽니다. 게다가 온라인 조회수는 10~20대에 치우쳐 가족·지역 수요를 알기 어렵습니다. 오른쪽 권리자도 종영 후 잔존 수요를 입증할 데이터가 없습니다.
+③ 핵심 [하단 결론]: ★ 결국 양측 모두 객관적인 수요 검증과 협업 연결 체계가 부족하다는 공통 과제를 겪고 있습니다.
+④ 넘김 [다음 장]: 이 연결 공백이 실제 시장 지표에서는 어떻게 나타나는지 보겠습니다.
+[키워드] 1) 기업 MG 부담·권리자 잔존 수요 → 2) ★ 객관적 수요 검증·연결 부족 → 3) 시장 성장 지표" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>현재 IP 협업 시장에서는 활용 기업과 권리자 양쪽 모두 실패 위험을 안고 있습니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 기업은 덜 팔려도 먼저 지급을 보장하는 최소 계약금, 즉 MG 부담이 큽니다. 게다가 온라인 조회수는 10~20대에 치우쳐 가족·지역 수요를 알기 어렵습니다. 오른쪽 권리자도 종영 후 잔존 수요를 입증할 데이터가 없습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>결국 양측 모두 객관적인 수요 검증과 협업 연결 체계가 부족하다는 공통 과제를 겪고 있습니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 연결 공백이 실제 시장 지표에서는 어떻게 나타나는지 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 기업 MG 부담·권리자 잔존 수요</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 객관적 수요 검증·연결 부족</span><span class="kw-pill"><b>3 넘김</b> 시장 성장 지표</span></div>
+  </div>
+</section><section id="p23" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 23</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>IP 시장의 성장과 연결 부족</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 37초 · 누적 11:47</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 국내외 IP 시장 동향과 세 가지 시사점을 정리한 화면입니다.
+② 근거 [중단]: 왼쪽처럼 캐릭터 시장은 7조 958억 원을 넘겼고 상반기도 6.8% 늘었으며, 정책 연결 경쟁률은 20대 1에 달합니다. 오른쪽 시사점처럼 시장은 커졌지만 대형 제작사도 IP 사업 비중이 평균 3%에 그쳐 연결 창구가 절실합니다.
+③ 핵심 [하단 결론]: ★ 바로 이 공백에서 수요 분석부터 사전 검증, IP 협업 연결로 이어지는 SK브로드밴드의 기회가 열립니다.
+④ 넘김 [다음 장]: 보유 데이터로 할 수 있는 다른 사업 대신 왜 이 영역을 골랐는지 보겠습니다.
+[키워드] 1) 7조 시장·20대 1·비중 3% → 2) ★ 분석·사전 검증·협업 연결 기회 → 3) B2B 대안 비교" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>국내외 IP 시장 동향과 세 가지 시사점을 정리한 화면입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽처럼 캐릭터 시장은 7조 958억 원을 넘겼고 상반기도 6.8% 늘었으며, 정책 연결 경쟁률은 20대 1에 달합니다. 오른쪽 시사점처럼 시장은 커졌지만 대형 제작사도 IP 사업 비중이 평균 3%에 그쳐 연결 창구가 절실합니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>바로 이 공백에서 수요 분석부터 사전 검증, IP 협업 연결로 이어지는 SK브로드밴드의 기회가 열립니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>보유 데이터로 할 수 있는 다른 사업 대신 왜 이 영역을 골랐는지 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 7조 시장·20대 1·비중 3%</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 분석·사전 검증·협업 연결 기회</span><span class="kw-pill"><b>3 넘김</b> B2B 대안 비교</span></div>
+  </div>
+</section><section id="p24" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 24</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>신규 사업 선정 근거</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 39초 · 누적 12:26</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 시청 데이터로 검토 가능한 네 가지 B2B 대안을 비교한 표입니다.
+② 근거 [중단]: 위쪽 세 줄처럼 시청률 판매는 채널 사업자 무료 지표나 IPTV 3사 공동 시청률 지표인 TV INDEX와 겹칩니다. 지역 광고도 이미 우리동네광고로 운영 중입니다. 원시 데이터 판매도 개인정보 부담이 큰 반면, 네 번째 안은 반복 시청 데이터의 강점을 살립니다.
+③ 핵심 [하단 결론]: ★ 그래서 데이터 자체 판매보다 IP 선정·검증·실행을 지원하는 신규 B2B 사업에 집중했습니다.
+④ 넘김 [다음 장]: 그렇다면 해외 사례나 경쟁사와 비교해 왜 SK브로드밴드여야 할까요?
+[키워드] 1) 위 세 대안 제외·아래 선정 → 2) ★ IP 선정·검증·실행 지원 집중 → 3) 해외 사례 비교" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>시청 데이터로 검토 가능한 네 가지 B2B 대안을 비교한 표입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>위쪽 세 줄처럼 시청률 판매는 채널 사업자 무료 지표나 IPTV 3사 공동 시청률 지표인 TV INDEX와 겹칩니다. 지역 광고도 이미 우리동네광고로 운영 중입니다. 원시 데이터 판매도 개인정보 부담이 큰 반면, 네 번째 안은 반복 시청 데이터의 강점을 살립니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>그래서 데이터 자체 판매보다 IP 선정·검증·실행을 지원하는 신규 B2B 사업에 집중했습니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>그렇다면 해외 사례나 경쟁사와 비교해 왜 SK브로드밴드여야 할까요?</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 위 세 대안 제외·아래 선정</span><span class="kw-pill kw-core"><b>2 하단 결론</b> IP 선정·검증·실행 지원 집중</span><span class="kw-pill"><b>3 넘김</b> 해외 사례 비교</span></div>
+  </div>
+</section><section id="p25" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 25</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>왜 SK브로드밴드인가?</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 36초 · 누적 13:02</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 해외 유사 사례와 저희 제안 모델의 차별점을 비교했습니다.
+② 근거 [중단]: 왼쪽 패럿 애널리틱스는 온라인 반응으로 수요를 추정합니다. 반면 오른쪽 SK브로드밴드는 이용률 70.9%인 TV의 실제 시청·결제 데이터를 씁니다. 또 제작 자회사를 둔 KT와 달리 특정 IP에 묶이지 않은 중립 연결자입니다.
+③ 핵심 [하단 결론]: ★ 무엇보다 수요 분석에서 실제 B tv 매체를 활용한 사전 검증과 홍보까지 연결한다는 점이 핵심입니다.
+④ 넘김 [다음 장]: 이 모델을 뒷받침하는 여섯 가지 핵심 자산을 살펴보겠습니다.
+[키워드] 1) 패럿 비교·TV 70.9%·중립성 → 2) ★ 매체 활용한 검증·홍보 연결 → 3) 6대 핵심 자산" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>해외 유사 사례와 저희 제안 모델의 차별점을 비교했습니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽 패럿 애널리틱스는 온라인 반응으로 수요를 추정합니다. 반면 오른쪽 SK브로드밴드는 이용률 70.9%인 TV의 실제 시청·결제 데이터를 씁니다. 또 제작 자회사를 둔 KT와 달리 특정 IP에 묶이지 않은 중립 연결자입니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>무엇보다 수요 분석에서 실제 B tv 매체를 활용한 사전 검증과 홍보까지 연결한다는 점이 핵심입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 모델을 뒷받침하는 여섯 가지 핵심 자산을 살펴보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 패럿 비교·TV 70.9%·중립성</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 매체 활용한 검증·홍보 연결</span><span class="kw-pill"><b>3 넘김</b> 6대 핵심 자산</span></div>
+  </div>
+</section><section id="p26" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 26</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>SK브로드밴드의 6대 핵심 자산</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 41초 · 누적 13:43</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 위쪽 막대처럼 SK브로드밴드는 약 940.9만 단자의 가입 기반을 갖추고 있습니다.
+② 근거 [중단]: 아래 왼쪽에서 VOD 기록과 에이닷, 키즈·가족 서비스 B tv ZEM으로 수요를 읽습니다. 가운데 카드·유통사 데이터 협력체 그랜데이터와 흥행 예측 모델로 소비력을 분석합니다. 그리고 오른쪽 B tv 화면에서 테스트와 홍보를 실행합니다.
+③ 핵심 [하단 결론]: ★ 이 여섯 자산을 묶어 정밀 분석은 IPTV 중심으로 수행하고, 케이블TV는 지역 분포 보완 지표로 활용합니다.
+④ 넘김 [다음 장]: 이 자산을 어떤 IP 구간에 집중할지 사업 모델과 대상을 보겠습니다.
+[키워드] 1) 940.9만·ZEM·그랜데이터·화면 → 2) ★ IPTV 정밀 분석·케이블 보완 → 3) 주력 대상 IP" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>위쪽 막대처럼 SK브로드밴드는 약 940.9만 단자의 가입 기반을 갖추고 있습니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>아래 왼쪽에서 VOD 기록과 에이닷, 키즈·가족 서비스 B tv ZEM으로 수요를 읽습니다. 가운데 카드·유통사 데이터 협력체 그랜데이터와 흥행 예측 모델로 소비력을 분석합니다. 그리고 오른쪽 B tv 화면에서 테스트와 홍보를 실행합니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>이 여섯 자산을 묶어 정밀 분석은 IPTV 중심으로 수행하고, 케이블TV는 지역 분포 보완 지표로 활용합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 자산을 어떤 IP 구간에 집중할지 사업 모델과 대상을 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 940.9만·ZEM·그랜데이터·화면</span><span class="kw-pill kw-core"><b>2 하단 결론</b> IPTV 정밀 분석·케이블 보완</span><span class="kw-pill"><b>3 넘김</b> 주력 대상 IP</span></div>
+  </div>
+</section><section id="p27" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 27</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>콘텐츠 IP 사업화 모델과 대상</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 36초 · 누적 14:19</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 데이터가 확실한 차이를 만드는 주력 대상과 단계별 확장 구조입니다.
+② 근거 [중단]: 위쪽 양옆의 메가 IP와 신작은 뺍니다. 대신 방영 뒤에도 꾸준히 소비되는 가운데 장수·중견 롱테일 IP를 상품 적합성과 권리까지 따져 고릅니다. 이어서 아래 화살표처럼 1단계 지원 서비스 검증 뒤 2단계 플랫폼으로 넓힙니다.
+③ 핵심 [하단 결론]: ★ 초기부터 대규모 플랫폼을 개발하거나 IP 판권을 직접 매입하는 위험은 피하는 방식입니다.
+④ 넘김 [다음 장]: 실제 프로젝트가 돌아가는 다섯 단계 실행 프로세스를 보겠습니다.
+[키워드] 1) 장수·중견 IP·1→2단계 확장 → 2) ★ 초기 플랫폼 개발·매입 지양 → 3) 5단계 프로세스" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>데이터가 확실한 차이를 만드는 주력 대상과 단계별 확장 구조입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>위쪽 양옆의 메가 IP와 신작은 뺍니다. 대신 방영 뒤에도 꾸준히 소비되는 가운데 장수·중견 롱테일 IP를 상품 적합성과 권리까지 따져 고릅니다. 이어서 아래 화살표처럼 1단계 지원 서비스 검증 뒤 2단계 플랫폼으로 넓힙니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>초기부터 대규모 플랫폼을 개발하거나 IP 판권을 직접 매입하는 위험은 피하는 방식입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>실제 프로젝트가 돌아가는 다섯 단계 실행 프로세스를 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 장수·중견 IP·1→2단계 확장</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 초기 플랫폼 개발·매입 지양</span><span class="kw-pill"><b>3 넘김</b> 5단계 프로세스</span></div>
+  </div>
+</section><section id="p28" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 28</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>5단계 사업 실행 프로세스</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 36초 · 누적 14:55</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 제조·유통은 파트너가 맡고 SK브로드밴드가 분석부터 홍보까지 맡는 다섯 단계입니다.
+② 근거 [중단]: 1·2단계에서 권리를 확인한 뒤 기업 고객 개인정보 없이 매장 권역과 시청 권역을 집계 단위로 매칭합니다. 3단계에서 관심 가구에만 배너·QR을 띄워 검증한 뒤 4·5단계 계약·홍보와 결과 분석으로 이어갑니다.
+③ 핵심 [하단 결론]: ★ 실물 제작 전에 무재고 사전 테스트를 거치고, 최종 성과는 실제 판매로 검증하는 구조입니다.
+④ 넘김 [다음 장]: 이 과정을 실제 유통사 가상 시나리오에 대입해 보겠습니다.
+[키워드] 1) 권역 집계 매칭·관심 가구 배너 → 2) ★ 무재고 사전 테스트·실판매 검증 → 3) 현장 시나리오" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>제조·유통은 파트너가 맡고 SK브로드밴드가 분석부터 홍보까지 맡는 다섯 단계입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>1·2단계에서 권리를 확인한 뒤 기업 고객 개인정보 없이 매장 권역과 시청 권역을 집계 단위로 매칭합니다. 3단계에서 관심 가구에만 배너·QR을 띄워 검증한 뒤 4·5단계 계약·홍보와 결과 분석으로 이어갑니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>실물 제작 전에 무재고 사전 테스트를 거치고, 최종 성과는 실제 판매로 검증하는 구조입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 과정을 실제 유통사 가상 시나리오에 대입해 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 권역 집계 매칭·관심 가구 배너</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 무재고 사전 테스트·실판매 검증</span><span class="kw-pill"><b>3 넘김</b> 현장 시나리오</span></div>
+  </div>
+</section><section id="p29" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 29</span>
+      <span class="chap-tag">07 제안 2) 신규 시장 개척</span>
+      <h2>현장 적용 시나리오</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 35초 · 누적 15:30</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 수도권 외곽 유통사가 가족 대상 캐릭터 간식을 기획하는 가상 시나리오입니다.
+② 근거 [중단]: 매장 권역에서 반복 시청이 높은 IP 서너 개를 추려 왼쪽 B tv 화면처럼 출시 검토 콘셉트를 띄웁니다. 오른쪽 순서대로 QR 응답과 알림 신청이 높은 후보로 계약과 홍보를 진행한 뒤 매장 실적을 분석합니다.
+③ 핵심 [하단 결론]: ★ 여기서 B tv 반응은 후보 간 상대 관심도로 활용하고, 구매 자체는 외부 판매로 확인합니다.
+④ 넘김 [다음 장]: 이 과정을 지원하며 돈을 버는 네 가지 수익모델을 보겠습니다.
+[키워드] 1) 외곽 유통사 간식·QR 비교 → 2) ★ 상대 관심도 비교·외부 판매 확인 → 3) 4대 수익모델" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>수도권 외곽 유통사가 가족 대상 캐릭터 간식을 기획하는 가상 시나리오입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>매장 권역에서 반복 시청이 높은 IP 서너 개를 추려 왼쪽 B tv 화면처럼 출시 검토 콘셉트를 띄웁니다. 오른쪽 순서대로 QR 응답과 알림 신청이 높은 후보로 계약과 홍보를 진행한 뒤 매장 실적을 분석합니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>여기서 B tv 반응은 후보 간 상대 관심도로 활용하고, 구매 자체는 외부 판매로 확인합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 과정을 지원하며 돈을 버는 네 가지 수익모델을 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 외곽 유통사 간식·QR 비교</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 상대 관심도 비교·외부 판매 확인</span><span class="kw-pill"><b>3 넘김</b> 4대 수익모델</span></div>
+  </div>
+</section><div class="part-banner">Part 3 · 수익성·검증 로드맵·결론</div><section id="p30" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 30</span>
+      <span class="chap-tag">08 실행 계획 및 기대효과</span>
+      <h2>신규 사업의 4대 수익모델</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 35초 · 누적 16:05</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 무수수료 핫딜의 한계를 보완한 네 가지 B2B 수익모델입니다.
+② 근거 [중단]: 첫 줄 분석·테스트료를 받고, 둘째 줄 연결 수수료는 특정 IP 편향을 막도록 고정 운영비 중심으로 받습니다. 셋째·넷째 줄처럼 공통 분석 체계를 정기 리포트 구독과 맞춤 홍보에 재활용해 범위의 경제도 확보합니다.
+③ 핵심 [하단 결론]: ★ 상품 판매액이 아니라 분석·운영·구독·홍보 서비스 대가를 직접 매출로 확보하는 구조입니다.
+④ 넘김 [다음 장]: 이 매출에서 실제로 이익이 남는지 따지는 건당 수익성 기준을 보겠습니다.
+[키워드] 1) 고정 운영비·범위의 경제 → 2) ★ 서비스 대가를 직접 매출로 확보 → 3) 건당 수익성 검증" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>무수수료 핫딜의 한계를 보완한 네 가지 B2B 수익모델입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>첫 줄 분석·테스트료를 받고, 둘째 줄 연결 수수료는 특정 IP 편향을 막도록 고정 운영비 중심으로 받습니다. 셋째·넷째 줄처럼 공통 분석 체계를 정기 리포트 구독과 맞춤 홍보에 재활용해 범위의 경제도 확보합니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>상품 판매액이 아니라 분석·운영·구독·홍보 서비스 대가를 직접 매출로 확보하는 구조입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 매출에서 실제로 이익이 남는지 따지는 건당 수익성 기준을 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 고정 운영비·범위의 경제</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 서비스 대가를 직접 매출로 확보</span><span class="kw-pill"><b>3 넘김</b> 건당 수익성 검증</span></div>
+  </div>
+</section><section id="p31" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 31</span>
+      <span class="chap-tag">08 실행 계획 및 기대효과</span>
+      <h2>프로젝트 건당 수익성 검증</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 30초 · 누적 16:35</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 초기 사업성은 프로젝트 한 건 단위의 손익으로 냉정하게 검증합니다.
+② 근거 [중단]: 왼쪽의 분석·운영·홍보 직접 매출에서 오른쪽 데이터 준비·테스트·영업 직접 비용을 뺍니다. 그렇게 계산된 아래쪽 프로젝트 수익 기여가 플러스인지부터 확인합니다.
+③ 핵심 [하단 결론]: ★ 건당 흑자와 고객의 재이용 의사가 확인된 뒤에야 후속 투자를 검토합니다.
+④ 넘김 [다음 장]: 이 원칙을 네 단계 관문으로 묶은 실행 로드맵을 보겠습니다.
+[키워드] 1) 직접 매출 빼기 직접 비용 → 2) ★ 건당 흑자·재이용 확인 후 투자 → 3) 4단계 로드맵" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>초기 사업성은 프로젝트 한 건 단위의 손익으로 냉정하게 검증합니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>왼쪽의 분석·운영·홍보 직접 매출에서 오른쪽 데이터 준비·테스트·영업 직접 비용을 뺍니다. 그렇게 계산된 아래쪽 프로젝트 수익 기여가 플러스인지부터 확인합니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>건당 흑자와 고객의 재이용 의사가 확인된 뒤에야 후속 투자를 검토합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>이 원칙을 네 단계 관문으로 묶은 실행 로드맵을 보겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 직접 매출 빼기 직접 비용</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 건당 흑자·재이용 확인 후 투자</span><span class="kw-pill"><b>3 넘김</b> 4단계 로드맵</span></div>
+  </div>
+</section><section id="p32" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 32</span>
+      <span class="chap-tag">08 실행 계획 및 기대효과</span>
+      <h2>4단계 실행 로드맵</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 34초 · 누적 17:09</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 통과 기준을 충족할 때만 후속 투자를 집행하는 네 단계 로드맵입니다.
+② 근거 [중단]: 1단계 첫 유료 계약을 확보한 뒤, 2단계에서는 자체 매체 편향을 막기 위해 SNS 방식보다 매장 판매·응모 성과가 앞서는지 봅니다. 3단계 건당 흑자와 재의뢰가 입증된 뒤에야 4단계 플랫폼으로 넓힙니다.
+③ 핵심 [하단 결론]: ★ 만약 기준에 미달하면 사업 방식을 즉시 조정하고 플랫폼 투자는 과감히 보류합니다.
+④ 넘김 [다음 장]: 실행 과정에서 마주할 네 가지 핵심 리스크와 대응책도 점검했습니다.
+[키워드] 1) 1~4단계 관문·매장 성과 우위 → 2) ★ 미달 시 방식 조정·투자 보류 → 3) 핵심 리스크 대응" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>통과 기준을 충족할 때만 후속 투자를 집행하는 네 단계 로드맵입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>1단계 첫 유료 계약을 확보한 뒤, 2단계에서는 자체 매체 편향을 막기 위해 SNS 방식보다 매장 판매·응모 성과가 앞서는지 봅니다. 3단계 건당 흑자와 재의뢰가 입증된 뒤에야 4단계 플랫폼으로 넓힙니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>만약 기준에 미달하면 사업 방식을 즉시 조정하고 플랫폼 투자는 과감히 보류합니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>실행 과정에서 마주할 네 가지 핵심 리스크와 대응책도 점검했습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 1~4단계 관문·매장 성과 우위</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 미달 시 방식 조정·투자 보류</span><span class="kw-pill"><b>3 넘김</b> 핵심 리스크 대응</span></div>
+  </div>
+</section><section id="p33" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 33</span>
+      <span class="chap-tag">08 실행 계획 및 기대효과</span>
+      <h2>핵심 리스크 및 대응 방안</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 35초 · 누적 17:44</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 현장에서 가장 먼저 제기될 네 가지 핵심 리스크와 대응 방안입니다.
+② 근거 [중단]: 첫 줄 개인정보는 지역·가구 집계로 다루고 처리방침에 따라 아동 타깃 광고는 금지합니다. 둘째 줄 직거래 이탈은 판매 분석·홍보 결합으로 막고, 아래 수요 미달과 구매 괴리는 소규모 검증과 매장 실판매 대조로 통제합니다.
+③ 핵심 [하단 결론]: ★ 결국 데이터 활용 권한과 기업 지불 의향, 실제 판매 성과를 단계마다 검증하는 것이 핵심입니다.
+④ 넘김 [다음 장]: 마지막으로 기대효과와 최종 결론을 정리하겠습니다.
+[키워드] 1) 아동 광고 금지·직거래 이탈 방지 → 2) ★ 권한·지불 의향·실판매 검증 → 3) 기대효과와 결론" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>현장에서 가장 먼저 제기될 네 가지 핵심 리스크와 대응 방안입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>첫 줄 개인정보는 지역·가구 집계로 다루고 처리방침에 따라 아동 타깃 광고는 금지합니다. 둘째 줄 직거래 이탈은 판매 분석·홍보 결합으로 막고, 아래 수요 미달과 구매 괴리는 소규모 검증과 매장 실판매 대조로 통제합니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>결국 데이터 활용 권한과 기업 지불 의향, 실제 판매 성과를 단계마다 검증하는 것이 핵심입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>마지막으로 기대효과와 최종 결론을 정리하겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 아동 광고 금지·직거래 이탈 방지</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 권한·지불 의향·실판매 검증</span><span class="kw-pill"><b>3 넘김</b> 기대효과와 결론</span></div>
+  </div>
+</section><section id="p34" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 34</span>
+      <span class="chap-tag">08 실행 계획 및 기대효과</span>
+      <h2>기대효과 및 최종 결론</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 35초 · 누적 18:19</span>
+      <button type="button" class="copy-btn" data-note="① 도입 [상단]: 지금까지 제안드린 전략의 세 가지 기대효과와 최종 결론입니다.
+② 근거 [중단]: 위쪽 세 카드처럼 유지 비용 통제로 본업 수익을 보전하고, 외부 기업에서 신규 B2B 수익을 확보합니다. 동시에 B tv 화면을 IP 마케팅 실행 매체로 넓힐 수 있습니다.
+③ 핵심 [하단 결론]: ★ 요약하면 기존 유료방송은 알뜰하게 방어하고, 보유 자산으로 새로운 수익 축을 검증해 나가는 전략입니다.
+④ 넘김 [다음 장]: 분석에 활용한 공식 통계와 참고문헌은 다음 화면 자료로 갈음하겠습니다.
+[34쪽 마지막 문장을 말하면서 35~37쪽 참고문헌 화면을 천천히 넘겨 38쪽 Q&amp;A 화면으로 이동합니다.]
+[키워드] 1) 세 가지 기대효과(01~03) → 2) ★ 본업 방어하고 새 수익 축 검증 → 3) 참고문헌 갈음·Q&amp;A" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row"><span class="role-badge">① 도입 [상단]</span>지금까지 제안드린 전략의 세 가지 기대효과와 최종 결론입니다.</p><p class="line-row"><span class="role-badge">② 근거 [중단]</span>위쪽 세 카드처럼 유지 비용 통제로 본업 수익을 보전하고, 외부 기업에서 신규 B2B 수익을 확보합니다. 동시에 B tv 화면을 IP 마케팅 실행 매체로 넓힐 수 있습니다.</p><p class="line-row core-row"><span class="role-badge badge-core">③ 핵심 [하단 결론]</span><strong>요약하면 기존 유료방송은 알뜰하게 방어하고, 보유 자산으로 새로운 수익 축을 검증해 나가는 전략입니다.</strong></p><p class="line-row"><span class="role-badge">④ 넘김 [다음 장]</span>분석에 활용한 공식 통계와 참고문헌은 다음 화면 자료로 갈음하겠습니다.</p>
+    <p class="stage">[34쪽 마지막 문장을 말하면서 35~37쪽 참고문헌 화면을 천천히 넘겨 38쪽 Q&amp;A 화면으로 이동합니다.]</p>
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 세 가지 기대효과(01~03)</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 본업 방어하고 새 수익 축 검증</span><span class="kw-pill"><b>3 넘김</b> 참고문헌 갈음·Q&amp;A</span></div>
+  </div>
+</section><div class="part-banner">클로징 · Q&amp;A</div><section id="p38" class="slide-card">
+  <header class="card-head">
+    <div class="head-left">
+      <span class="pdf-tag">PDF 38</span>
+      <span class="chap-tag">Q&amp;A</span>
+      <h2>Q&amp;A</h2>
+    </div>
+    <div class="head-right">
+      <span class="time-badge">권장 10초 · 누적 18:29</span>
+      <button type="button" class="copy-btn" data-note="이상으로 2조의 발표를 마치겠습니다. 경청해 주셔서 감사합니다. 질문이나 의견 주시면 성실히 답변드리겠습니다.
+[키워드] 1) 발표 마무리 → 2) ★ 경청 감사 → 3) 질의응답 안내" onclick="copyNote(this)">노트 복사</button>
+    </div>
+  </header>
+  <div class="script-body">
+    <p class="line-row">이상으로 2조의 발표를 마치겠습니다. 경청해 주셔서 감사합니다. 질문이나 의견 주시면 성실히 답변드리겠습니다.</p>
+    
+  </div>
+  <div class="kw-box">
+    <div class="kw-label">연습 키워드 3개</div>
+    <div class="kw-list"><span class="kw-pill"><b>1 중단 근거</b> 발표 마무리</span><span class="kw-pill kw-core"><b>2 하단 결론</b> 경청 감사</span><span class="kw-pill"><b>3 넘김</b> 질의응답 안내</span></div>
+  </div>
+</section>
+</main>
+<script>
+function setMode(mode, btn) {
+  document.body.classList.remove('mode-kw', 'mode-clean');
+  if (mode === 'kw') document.body.classList.add('mode-kw');
+  if (mode === 'clean') document.body.classList.add('mode-clean');
+  document.querySelectorAll('.mode-group .btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function copyNote(btn) {
+  const text = btn.getAttribute('data-note');
+  navigator.clipboard.writeText(text).then(() => {
+    const orig = btn.textContent;
+    btn.textContent = '복사 완료!';
+    setTimeout(() => btn.textContent = orig, 1300);
+  });
+}
+let sec = 0, timerId = null;
+function renderTimer() {
+  const m = String(Math.floor(sec / 60)).padStart(2, '0');
+  const s = String(sec % 60).padStart(2, '0');
+  const el = document.getElementById('timerDisplay');
+  el.textContent = m + ':' + s;
+  el.style.color = sec > 1200 ? '#c83b16' : (sec >= 900 ? '#1b7f3b' : '#222');
+}
+function toggleTimer() {
+  const btn = document.getElementById('timerStartBtn');
+  if (timerId) {
+    clearInterval(timerId);
+    timerId = null;
+    btn.textContent = '계속';
+  } else {
+    timerId = setInterval(() => { sec++; renderTimer(); }, 1000);
+    btn.textContent = '일시정지';
+  }
+}
+function resetTimer() {
+  if (timerId) { clearInterval(timerId); timerId = null; }
+  sec = 0;
+  renderTimer();
+  document.getElementById('timerStartBtn').textContent = '타이머 시작';
+}
+</script>
+</body>
+</html>
